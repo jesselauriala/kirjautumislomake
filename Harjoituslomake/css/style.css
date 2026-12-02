@@ -1,0 +1,88 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  padding: 40px 16px;
+  font-family: Arial, sans-serif;
+  background-color: #ececec;
+}
+
+.sivu {
+  width: min(100%, 600px);
+  margin: 0 auto;
+  padding: 24px;
+  background-color: #f5f5f5;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+}
+
+.lomake {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+}
+
+.otsikko {
+  margin: 0 0 8px;
+  text-align: center;
+  font-size: 24px;
+}
+
+.kentta {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ryhma,
+.kentta {
+  width: 100%;
+  background-color: #e0e0e0;
+  padding: 12px;
+  border: 0;
+  border-radius: 6px;
+}
+
+.ryhma {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ryhma legend {
+  padding: 0 5px;
+  font-weight: bold;
+}
+
+.valinta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.valinta input {
+  flex: 0 0 auto;
+}
+
+input[type="text"],
+input[type="password"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  font: inherit;
+}
+
+textarea {
+  resize: vertical;
+}
+
+
