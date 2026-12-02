@@ -31,7 +31,7 @@ HTML lataa vain `main.js`:n, joka hakee kaksi muuta importeilla.
 
 | Tiedosto | Tekijä | Sisältö |
 |----------|--------|---------|
-| `main.js`   | Roope | kuuntelee lomakkeen submitia ja kutsuu molempia tarkistuksia |
+| `main.js`   | Jesse | kuuntelee lomakkeen submitia ja kutsuu molempia tarkistuksia |
 | `ylaosa.js` | Roope | exporttaa `tarkistaYlaosa()`: nimi, salasana, radiot |
 | `alaosa.js` | Jesse | exporttaa `tarkistaAlaosa()`: checkboxit, select, textarea |
 
