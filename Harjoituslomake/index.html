@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kirjautumislomake</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="sivu">
+        <form class="lomake">
+
+            <h1 class="otsikko">Kirjautumislomake</h1>
+
+            <div class="kentta">
+                <label for="nimi">Nimi</label>
+                <input type="text" id="nimi" name="nimi">
+            </div>
+
+            <div class="kentta">
+                <label for="salasana">Salasana</label>
+                <input type="password" id="salasana" name="salasana">
+            </div>
+
+            <fieldset class="ryhma">
+                <legend>Millainen koneen käyttäjä olet?</legend>
+                <label class="valinta"><input type="radio" name="kayttaja" value="pelaaja"> Himopelaaja</label>
+                <label class="valinta"><input type="radio" name="kayttaja" value="opiskelu"> Käytän opiskeluun</label>
+                <label class="valinta"><input type="radio" name="kayttaja" value="ei"> En käytä konetta</label>
+            </fieldset>
+
+            <fieldset class="ryhma">
+                <legend>Mitä mieltä olet sivustostani tähän asti?</legend>
+                <label class="valinta"><input type="checkbox" name="mielipide" value="hienot"> Todella hienot</label>
+                <label class="valinta"><input type="checkbox" name="mielipide" value="ammattimainen"> Ammattimaisesti tehty</label>
+                <label class="valinta"><input type="checkbox" name="mielipide" value="ostan"> Ostan sinulta!</label>
+            </fieldset>
+
+            <div class="kentta">
+                <label for="aine">Mikä on lempiaineesi Keudassa?</label>
+                <select id="aine" name="aine">
+                    <option value="ammattiaineet">Ammattiaineet</option>
+                    <option value="yhteiset">Yhteiset tutkinnon osat</option>
+                    <option value="valinnaiset">Valinnaiset</option>
+                </select>
+            </div>
+
+            <div class="kentta">
+                <label for="palaute">Kerro, miten kehittäisit sivujani</label>
+                <textarea id="palaute" name="palaute" rows="5"></textarea>
+            </div>
+
+        </form>
+    </main>
+</body>
+</html>
